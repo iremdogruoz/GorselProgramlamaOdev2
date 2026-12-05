@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlamaOdev2.Views.AnaSayfaPage"
+             Title="Ana Sayfa"
+             BackgroundColor="#F7F8FC">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24"
+                             Spacing="18"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center">
+
+            <Border Stroke="#2E5B5B"
+                    StrokeThickness="3"
+                    StrokeShape="RoundRectangle 95"
+                    WidthRequest="190"
+                    HeightRequest="190"
+                    HorizontalOptions="Center">
+                <Image x:Name="ProfilImage"
+                       Source="profil.jpeg"
+                       Aspect="AspectFill" />
+            </Border>
+
+            
+            <Label x:Name="AdSoyadLabel"
+                   Text="İrem Doğruöz"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#1E293B"
+                   HorizontalTextAlignment="Center" />
+
+            
+            <Border BackgroundColor="White"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="18">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Bartın Üniversitesi"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#2E5B5B"
+                           HorizontalTextAlignment="Center" />
+                    <Label Text="Bilgisayar Mühendisliği Bölümü"
+                           FontSize="14"
+                           TextColor="#334155"
+                           HorizontalTextAlignment="Center" />
+                    <Label Text="BSM352 - Görsel Programlama | Ödev-2"
+                           FontSize="13"
+                           TextColor="#64748B"
+                           HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

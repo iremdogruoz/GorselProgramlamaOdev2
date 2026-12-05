@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlamaOdev2.Views.RenkSeciciPage"
+             Title="Renk Seçici">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Border BackgroundColor="#F2FFFFFF"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="16">
+                <VerticalStackLayout Spacing="14">
+
+                    <Label Text="RGB Renk Seçici"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="#1E293B"
+                           HorizontalTextAlignment="Center" />
+
+                    <!-- Kırmızı (Red) -->
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Kırmızı (Red)"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#B91C1C" />
+                            <Label x:Name="RedDegerLabel"
+                                   Grid.Column="1"
+                                   Text="128"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#B91C1C" />
+                        </Grid>
+                        <Slider x:Name="RedSlider"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="128"
+                                MinimumTrackColor="#DC2626"
+                                ThumbColor="#DC2626"
+                                ValueChanged="OnRgbSliderChanged" />
+                    </VerticalStackLayout>
+
+                    <!-- Yeşil (Green) -->
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Yeşil (Green)"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#15803D" />
+                            <Label x:Name="GreenDegerLabel"
+                                   Grid.Column="1"
+                                   Text="128"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#15803D" />
+                        </Grid>
+                        <Slider x:Name="GreenSlider"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="128"
+                                MinimumTrackColor="#16A34A"
+                                ThumbColor="#16A34A"
+                                ValueChanged="OnRgbSliderChanged" />
+                    </VerticalStackLayout>
+
+                    <!-- Mavi (Blue) -->
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Mavi (Blue)"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#1D4ED8" />
+                            <Label x:Name="BlueDegerLabel"
+                                   Grid.Column="1"
+                                   Text="128"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#1D4ED8" />
+                        </Grid>
+                        <Slider x:Name="BlueSlider"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="128"
+                                MinimumTrackColor="#2563EB"
+                                ThumbColor="#2563EB"
+                                ValueChanged="OnRgbSliderChanged" />
+                    </VerticalStackLayout>
+
+                    <!-- Oluşturulan #RRGGBB Renk Kodu -->
+                    <Border BackgroundColor="White"
+                            Stroke="#CBD5E1"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10"
+                            Padding="12">
+                        <Label x:Name="RenkKoduLabel"
+                               Text="#808080"
+                               FontSize="20"
+                               FontAttributes="Bold"
+                               TextColor="#0F172A"
+                               HorizontalTextAlignment="Center" />
+                    </Border>
+
+                    <!-- Kopyala ve Rastgele Renk Butonları -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                        <Button x:Name="KopyalaButton"
+                                Grid.Column="0"
+                                Text="Kopyala"
+                                BackgroundColor="#2E5B5B"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                Clicked="OnKopyalaClicked" />
+
+                        <Button x:Name="RastgeleRenkButton"
+                                Grid.Column="1"
+                                Text="Rastgele Renk"
+                                BackgroundColor="#334155"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                Clicked="OnRastgeleRenkClicked" />
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

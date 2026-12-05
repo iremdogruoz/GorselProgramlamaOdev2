@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlamaOdev2.Views.VkiHesaplamaPage"
+             Title="Vücut Kitle İndeksi"
+             BackgroundColor="#F7F8FC">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label Text="Vücut Kitle İndeksi (VKİ)"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#1E293B" />
+
+            <Border BackgroundColor="White"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="16">
+                <VerticalStackLayout Spacing="16">
+
+                    <!-- Kilo Slider -->
+                    <VerticalStackLayout Spacing="6">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Kilo (kg)"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#334155" />
+                            <Label x:Name="KiloDegerLabel"
+                                   Grid.Column="1"
+                                   Text="70.0 kg"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#2E5B5B" />
+                        </Grid>
+
+                        <Slider x:Name="KiloSlider"
+                                Minimum="30"
+                                Maximum="200"
+                                Value="70"
+                                MinimumTrackColor="#2E5B5B"
+                                ThumbColor="#2E5B5B"
+                                ValueChanged="OnDegerDegisti" />
+                    </VerticalStackLayout>
+
+                    <!-- Boy Slider -->
+                    <VerticalStackLayout Spacing="6">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Boy (cm)"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#334155" />
+                            <Label x:Name="BoyDegerLabel"
+                                   Grid.Column="1"
+                                   Text="170.0 cm"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#2E5B5B" />
+                        </Grid>
+
+                        <Slider x:Name="BoySlider"
+                                Minimum="100"
+                                Maximum="230"
+                                Value="170"
+                                MinimumTrackColor="#2E5B5B"
+                                ThumbColor="#2E5B5B"
+                                ValueChanged="OnDegerDegisti" />
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Dinamik VKİ Sonuç Kartı -->
+            <Border BackgroundColor="White"
+                    Stroke="#CBD5E1"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="18">
+                <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                    <Label x:Name="VkiSonucLabel"
+                           Text="VKİ: 24.22"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="#1E293B"
+                           HorizontalTextAlignment="Center" />
+
+                    <Label x:Name="DurumLabel"
+                           Text="Normal Kilolu"
+                           FontSize="17"
+                           FontAttributes="Bold"
+                           TextColor="#2E5B5B"
+                           HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
